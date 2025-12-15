@@ -74,17 +74,6 @@
   "localizedDescription": "8 Ball Pool IPA Mod.",
   "versionDate": "2025-10-07"
  },
-    {
-  "name": "Auto Clicker iOS ",
-  "bundleIdentifier": "com.applejr.isolution",
-  "developerName": "iSolution",
-  "iconURL": "https://play-lh.googleusercontent.com/yxaaekRi2IaxQXTF98yoWmln5KroTSjqxf70R4rbCr0UwWZU5PS0_YL91M91fxiYJMw",
-  "version": "2.6.0",
-  "size": 17520000,
-  "downloadURL": "https://youtu.be/tsJj330FU4E?si=foHVS2b-OTvicPAt",
-  "localizedDescription": "Auto Clicker.",
-  "versionDate": "4912-11-11"
- },
      {
   "name": "CapCut PRO IPA MOD ",
   "bundleIdentifier": "com.applejr.capcut",
@@ -96,28 +85,8 @@
   "localizedDescription": "CapCut PRO IPA MOD.",
   "versionDate": "2025-10-07"
  },
-    {
-  "name": "Krnl Executor iOS",
-  "bundleIdentifier": "com.applejr.krnlexecutor",
-  "developerName": "Direct Install",
-  "iconURL": "https://cdn.wearedevs.net/images/thumbnails/krnl.jpeg",
-  "version": "2.692.843",
-  "size": 17520000,
-  "downloadURL": "itms-services://?action=download-manifest&url=https://raw.githubusercontent.com/brawlmodlol/Signed-IPA/refs/heads/main/krnl.plist",
-  "localizedDescription": "kRNL Executor iOS 2025 — Jailbreak-Free Roblox Executor for iPhone and iPad.",
-  "versionDate": "2692-10-07"
- },
-    {
-  "name": "TrollStoreX",
-  "bundleIdentifier": "com.applejr.Trollstore",
-  "developerName": "Direct Install",
-  "iconURL": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUcOWB5Oj8q0tqyvIH9oteaMIzpfJmIirXZA&s",
-  "version": "91.0.1",
-  "size": 17520000,
-  "downloadURL": "https://is.gd/AHz7hx",
-  "localizedDescription": "Spoofer— Jailbreak-Free Roblox Executor for iPhone and iPad.",
-  "versionDate": "2692-10-07"
- },
+  
+
     {
       "name": "Lightroom",
       "bundleIdentifier": "com.adobe.lrmobilephone",
